@@ -28,5 +28,4 @@ Estes arquivos são usados apenas nos cards de catálogo da Sollar Representaç�
 | Brinquemix | `brinquemix.png` | https://brinquemix.com.br/assets/img/logo1.png |
 | Bang Toys | `bang-toys.png` | Logo fornecida pela Sollar; catálogo oficial no Drive. |
 | Porcelanas Lu | `porcelanas-lu.jpg` | Logo fornecida pela Sollar; site oficial: https://porcelanaslu.com.br/ |
-| Espelhos Leão | `espelhos-leao.jpg` | Logo fornecida pela Sollar; site oficial: https://espelhosleao.com.br/ |
 | Prozent | `prozent.jpg` | Logo fornecida pela Sollar; site oficial: https://prozent.com.br/ |
